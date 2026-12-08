@@ -1,0 +1,101 @@
+Date,Type,Brand,Size,Colour,Gender,Location
+19-Oct,H,Longchamp,M,Black,F,uni
+19-Oct,B,Nike,L,Blue,M,train
+19-Oct,H,Charles & Keith,S,Brown,F,uni
+20-Oct,B,Adidas,M,Black,M,uni
+21-Oct,H,Coach,L,Brown,F,train
+21-Oct,H,Longchamp,L,Brown,F,train
+22-Oct,H,Charles & Keith,L,Burgundy,F,train
+23-Oct,B,North face,M,Black,F,uni
+23-Oct,H,Coach,L,Black,F,uni
+23-Oct,B,Nike,M,Black,M,uni
+24-Oct,H,Coach,S,Brown,F,train
+24-Oct,H,Longchamp,S,Cream,F,train
+26-Oct,B,North face,L,Black,M,uni
+26-Oct,H,Charles & Keith,S,Brown,F,uni
+26-Oct,H,Longchamp,M,Brown,F,uni
+27-Oct,B,Adidas,L,Blue,M,train
+27-Oct,H,Polo,L,Burgundy,F,uni
+27-Oct,H,Charles & Keith,M,Brown,F,uni
+28-Oct,B,Nike,L,Black,F,train
+28-Oct,H,Coach,L,Black,F,train
+30-Oct,H,Longchamp,L,Black,F,uni
+30-Oct,H,Longchamp,L,Blue,F,uni
+30-Oct,B,Adidas,M,Black,F,uni
+2-Nov,B,Nike,M,Black,M,uni
+2-Nov,B,Nike,M,Blue,L,train
+3-Nov,H,Charles & Keith,L,Burgundy,F,uni
+3-Nov,B,Coach,L,Brown,F,train
+3-Nov,B,Coach,M,Black,F,train
+4-Nov,H,Longchamp,M,Black,F,uni
+4-Nov,B,Nike,L,White,M,train
+4-Nov,H,Coach,S,Brown,F,uni
+5-Nov,B,North face,M,Blue,F,train
+5-Nov,H,Charles & Keith,L,Black,F,uni
+5-Nov,H,Polo,M,Burgundy,M,train
+6-Nov,B,Adidas,L,Black,M,uni
+6-Nov,H,Longchamp,S,Cream,F,train
+6-Nov,H,Coach,M,Brown,F,uni
+7-Nov,B,Nike,M,Blue,M,uni
+7-Nov,H,Charles & Keith,S,Black,F,train
+7-Nov,B,North face,L,Black,M,train
+8-Nov,H,Longchamp,L,Brown,F,uni
+8-Nov,B,Adidas,M,White,F,train
+8-Nov,H,Coach,M,Burgundy,F,uni
+9-Nov,H,Polo,L,Blue,M,train
+9-Nov,B,Nike,S,Black,F,uni
+9-Nov,H,Charles & Keith,M,Brown,F,train
+10-Nov,B,North face,M,Black,M,uni
+10-Nov,H,Longchamp,M,Black,F,train
+10-Nov,H,Coach,L,Cream,F,uni
+11-Nov,B,Adidas,L,Blue,M,train
+11-Nov,H,Charles & Keith,S,Burgundy,F,uni
+11-Nov,H,Longchamp,L,Brown,F,train
+12-Nov,B,Nike,M,Black,F,uni
+12-Nov,H,Polo,M,Brown,M,train
+12-Nov,H,Coach,S,Black,F,uni
+13-Nov,B,North face,L,Blue,M,train
+13-Nov,H,Longchamp,M,Cream,F,uni
+13-Nov,B,Adidas,S,Black,F,train
+14-Nov,H,Charles & Keith,L,Brown,F,uni
+14-Nov,H,Coach,M,Black,F,train
+14-Nov,B,Nike,L,White,M,uni
+15-Nov,H,Longchamp,S,Burgundy,F,train
+15-Nov,B,North face,M,Black,F,uni
+15-Nov,H,Polo,L,Blue,M,train
+16-Nov,B,Adidas,M,Black,M,uni
+16-Nov,H,Coach,L,Brown,F,train
+16-Nov,H,Charles & Keith,M,Cream,F,uni
+17-Nov,B,Nike,S,Blue,M,train
+17-Nov,H,Longchamp,L,Black,F,uni
+17-Nov,H,Coach,M,Burgundy,F,train
+18-Nov,B,North face,L,Black,M,uni
+18-Nov,H,Charles & Keith,S,Brown,F,train
+18-Nov,B,Adidas,M,Blue,F,uni
+19-Nov,H,Polo,M,Burgundy,M,train
+19-Nov,H,Longchamp,M,Brown,F,uni
+19-Nov,B,Nike,L,Black,F,train
+20-Nov,H,Coach,S,Cream,F,uni
+20-Nov,B,North face,M,Blue,M,train
+20-Nov,H,Charles & Keith,L,Black,F,uni
+21-Nov,B,Adidas,L,White,M,train
+21-Nov,H,Longchamp,S,Brown,F,uni
+21-Nov,H,Polo,M,Black,M,train
+22-Nov,B,Nike,M,Blue,F,uni
+22-Nov,H,Coach,L,Burgundy,F,train
+22-Nov,H,Charles & Keith,M,Brown,F,uni
+23-Nov,B,North face,S,Black,M,train
+23-Nov,H,Longchamp,L,Cream,F,uni
+23-Nov,B,Adidas,M,Black,F,train
+24-Nov,H,Coach,M,Brown,F,uni
+24-Nov,B,Nike,L,White,M,train
+24-Nov,H,Charles & Keith,S,Burgundy,F,uni
+26-Nov,B,North face,M,Blue,F,train
+26-Nov,H,Longchamp,M,Black,F,uni
+27-Nov,H,Polo,L,Brown,M,train
+27-Nov,B,Adidas,S,Black,M,uni
+28-Nov,H,Coach,L,Cream,F,train
+29-Nov,H,Charles & Keith,M,Brown,F,uni
+30-Nov,B,Nike,M,Black,M,train
+1-Dec,H,Longchamp,L,Burgundy,F,uni
+2-Dec,B,North face,M,Black,F,train
